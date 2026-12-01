@@ -1,0 +1,109 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: Framework
+
+    # Real databases for the integration tests (Identities on SQL Server; Outbox, Unit of Work and Audit on
+    # SQL Server and PostgreSQL). Throw-away credentials: the containers live only for this job.
+    services:
+      mssql:
+        image: mcr.microsoft.com/mssql/server:2022-latest
+        env:
+          ACCEPT_EULA: "Y"
+          MSSQL_SA_PASSWORD: Poshteh-Ci-2026!
+        ports: [ "1433:1433" ]
+        options: >-
+          --health-cmd "/opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P 'Poshteh-Ci-2026!' -Q 'SELECT 1' -b -o /dev/null"
+          --health-interval 10s --health-timeout 5s --health-retries 20
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: [ "5432:5432" ]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+
+    env:
+      POSHTEH_SQL: Server=localhost,1433;User Id=sa;Password=Poshteh-Ci-2026!;TrustServerCertificate=true
+      POSHTEH_IDENTITIES_SQL: Server=localhost,1433;User Id=sa;Password=Poshteh-Ci-2026!;TrustServerCertificate=true
+      POSHTEH_POSTGRES: Host=localhost;Port=5432;Username=postgres;Password=postgres
+      # A missing database fails the run instead of silently skipping the integration tests.
+      POSHTEH_REQUIRE_DATABASES: "1"
+      DOTNET_NOLOGO: "1"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: Framework/global.json
+
+      - name: Build
+        run: dotnet build Poshteh.slnx -c Release
+
+      # Unit, architecture, contract and integration tests, with Coverlet. Test projects that own a core package
+      # fail below their line-coverage threshold (Directory.Build.targets, PoshtehCoverageThreshold).
+      - name: Test
+        run: >
+          dotnet test Poshteh.slnx -c Release --no-build
+          -p:CollectCoverage=true
+          --logger "trx" --results-directory ${{ github.workspace }}/artifacts/test-results
+
+      - name: No skipped tests
+        if: always()
+        shell: bash
+        run: |
+          skipped=$(grep -ho 'outcome="NotExecuted"' "$GITHUB_WORKSPACE"/artifacts/test-results/*.trx | wc -l)
+          echo "Skipped tests: $skipped"
+          if [ "$skipped" -ne 0 ]; then
+            grep -h -B1 'outcome="NotExecuted"' "$GITHUB_WORKSPACE"/artifacts/test-results/*.trx | grep -o 'testName="[^"]*"' || true
+            echo "::error::$skipped test(s) were skipped. CI must run every test."
+            exit 1
+          fi
+
+      - name: Coverage summary
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "## Line coverage"
+            echo "| Test project | Package | Line |"
+            echo "|---|---|---|"
+            for report in artifacts/coverage/*/coverage.cobertura.xml; do
+              [ -f "$report" ] || continue
+              project=$(basename "$(dirname "$report")")
+              case "$project" in *ArchitectureTests|*ContractTests) continue ;; esac   # reflection only, no coverage
+              grep -o '<package name="[^"]*" line-rate="[^"]*"' "$report" \
+                | sed -E 's/<package name="([^"]*)" line-rate="([^"]*)"/\1 \2/' \
+                | awk -v project="$project" '{ printf "| %s | %s | %.1f%% |\n", project, $1, $2 * 100 }'
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload test results and coverage
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: |
+            ${{ github.workspace }}/artifacts/test-results
+            Framework/artifacts/coverage
+          if-no-files-found: warn

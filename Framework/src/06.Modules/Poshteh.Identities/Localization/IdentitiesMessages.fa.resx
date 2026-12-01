@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Identities.User.NotFound" xml:space="preserve">
+    <value>کاربر یافت نشد.</value>
+  </data>
+  <data name="Identities.Role.NotFound" xml:space="preserve">
+    <value>نقش یافت نشد.</value>
+  </data>
+  <data name="Identities.Feature.NotFound" xml:space="preserve">
+    <value>قابلیت یافت نشد.</value>
+  </data>
+  <data name="Identities.Feature.ParentNotFound" xml:space="preserve">
+    <value>قابلیت والد یافت نشد.</value>
+  </data>
+  <data name="Identities.Access.NotFound" xml:space="preserve">
+    <value>دسترسی یافت نشد.</value>
+  </data>
+  <data name="Identities.User.AlreadyExists" xml:space="preserve">
+    <value>کاربری با این نام کاربری از قبل وجود دارد.</value>
+  </data>
+  <data name="Identities.User.EmailAlreadyExists" xml:space="preserve">
+    <value>کاربری با این ایمیل از قبل وجود دارد.</value>
+  </data>
+  <data name="Identities.Role.AlreadyExists" xml:space="preserve">
+    <value>نقشی با این نام از قبل وجود دارد.</value>
+  </data>
+  <data name="Identities.Feature.AlreadyExists" xml:space="preserve">
+    <value>قابلیتی با این کلید از قبل وجود دارد.</value>
+  </data>
+  <data name="Identities.Access.AlreadyExists" xml:space="preserve">
+    <value>دسترسی با این کلید از قبل وجود دارد.</value>
+  </data>
+  <data name="Identities.User.LastAdministrator.Conflict" xml:space="preserve">
+    <value>این تغییر سامانه را بدون مدیر فعال می‌گذارد.</value>
+  </data>
+  <data name="Identities.User.LastDeveloper.Conflict" xml:space="preserve">
+    <value>این تغییر سامانه را بدون توسعه‌دهنده‌ی فعال می‌گذارد.</value>
+  </data>
+  <data name="Identities.Role.SystemRole.Conflict" xml:space="preserve">
+    <value>نقش‌های سیستمی قابل تغییر نام یا حذف نیستند.</value>
+  </data>
+  <data name="Identities.Feature.HasChildren.Conflict" xml:space="preserve">
+    <value>این قابلیت زیرمجموعه دارد؛ ابتدا آن‌ها را حذف یا جابه‌جا کنید.</value>
+  </data>
+  <data name="Identities.Feature.CircularParent" xml:space="preserve">
+    <value>قابلیت نمی‌تواند زیرمجموعه‌ی خودش یا فرزندانش باشد.</value>
+  </data>
+  <data name="Identities.Auth.Unauthorized" xml:space="preserve">
+    <value>ابتدا وارد سامانه شوید.</value>
+  </data>
+  <data name="Identities.Permission.Forbidden" xml:space="preserve">
+    <value>شما مجوز انجام این عملیات را ندارید.</value>
+  </data>
+  <data name="Identities.Permission.AdministratorRole.Forbidden" xml:space="preserve">
+    <value>فقط مدیر سامانه می‌تواند نقش مدیر یا نقش‌های سیستمی را تغییر دهد.</value>
+  </data>
+  <data name="Identities.Permission.DeveloperRole.Forbidden" xml:space="preserve">
+    <value>فقط توسعه‌دهنده می‌تواند نقش توسعه‌دهنده یا کاربران دارای آن را مدیریت کند.</value>
+  </data>
+  <data name="Identities.Permission.RoleEscalation.Forbidden" xml:space="preserve">
+    <value>فقط نقش‌هایی را می‌توانید تخصیص دهید که همه‌ی قابلیت‌هایشان را خودتان دارید.</value>
+  </data>
+  <data name="Identities.Permission.FeatureEscalation.Forbidden" xml:space="preserve">
+    <value>فقط قابلیت‌هایی را می‌توانید اعطا کنید که خودتان دارید.</value>
+  </data>
+  <data name="Identities.Permission.UserManagement.Forbidden" xml:space="preserve">
+    <value>فقط مدیر سامانه می‌تواند کاربران دارای نقش مدیر یا نقش سیستمی را مدیریت کند.</value>
+  </data>
+  <data name="Identities.Permission.UserFeatureEscalation.Forbidden" xml:space="preserve">
+    <value>فقط کاربرانی را می‌توانید مدیریت کنید که همه‌ی قابلیت‌هایشان را خودتان دارید.</value>
+  </data>
+  <data name="Identities.Permission.Administration.Forbidden" xml:space="preserve">
+    <value>فقط مدیر سامانه می‌تواند تعریف دسترسی‌ها و قابلیت‌ها را تغییر دهد.</value>
+  </data>
+  <data name="Identities.Permission.SelfRoleChange.Forbidden" xml:space="preserve">
+    <value>نمی‌توانید نقش‌های خودتان را تغییر دهید.</value>
+  </data>
+  <data name="Identities.Permission.SelfPasswordReset.Forbidden" xml:space="preserve">
+    <value>نمی‌توانید رمز عبور خودتان را بازنشانی کنید. آن را با رمز فعلی تغییر دهید (me/change-password).</value>
+  </data>
+  <data name="Identities.User.InvalidUserName" xml:space="preserve">
+    <value>نام کاربری نامعتبر است.</value>
+  </data>
+  <data name="Identities.User.InvalidEmail" xml:space="preserve">
+    <value>نشانی ایمیل نامعتبر است.</value>
+  </data>
+  <data name="Identities.User.PasswordMismatch" xml:space="preserve">
+    <value>رمز عبور فعلی نادرست است.</value>
+  </data>
+  <data name="Identities.User.Inactive" xml:space="preserve">
+    <value>این حساب کاربری غیرفعال است.</value>
+  </data>
+  <data name="Identities.User.PasswordInvalid" xml:space="preserve">
+    <value>رمز عبور شرایط لازم را ندارد: {0}</value>
+  </data>
+  <data name="Identities.Password.PasswordTooShort" xml:space="preserve">
+    <value>طول آن کافی نیست</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresDigit" xml:space="preserve">
+    <value>باید عدد داشته باشد</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresLower" xml:space="preserve">
+    <value>باید حرف کوچک لاتین داشته باشد</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresUpper" xml:space="preserve">
+    <value>باید حرف بزرگ لاتین داشته باشد</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>باید یک نماد (غیر از حرف و عدد) داشته باشد</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresUniqueChars" xml:space="preserve">
+    <value>باید نویسه‌های متمایز بیشتری داشته باشد</value>
+  </data>
+  <data name="Identities.OperationFailed" xml:space="preserve">
+    <value>عملیات انجام نشد.</value>
+  </data>
+  <data name="Identities.User.Created" xml:space="preserve">
+    <value>کاربر ایجاد شد.</value>
+  </data>
+  <data name="Identities.User.Updated" xml:space="preserve">
+    <value>کاربر به‌روزرسانی شد.</value>
+  </data>
+  <data name="Identities.User.Deleted" xml:space="preserve">
+    <value>کاربر حذف شد.</value>
+  </data>
+  <data name="Identities.User.Activated" xml:space="preserve">
+    <value>کاربر فعال شد.</value>
+  </data>
+  <data name="Identities.User.Deactivated" xml:space="preserve">
+    <value>کاربر غیرفعال شد.</value>
+  </data>
+  <data name="Identities.User.PasswordReset" xml:space="preserve">
+    <value>رمز عبور بازنشانی شد.</value>
+  </data>
+  <data name="Identities.User.PasswordChanged" xml:space="preserve">
+    <value>رمز عبور تغییر کرد.</value>
+  </data>
+  <data name="Identities.User.ProfileUpdated" xml:space="preserve">
+    <value>نمایه به‌روزرسانی شد.</value>
+  </data>
+  <data name="Identities.User.EmailChanged" xml:space="preserve">
+    <value>ایمیل تغییر کرد.</value>
+  </data>
+  <data name="Identities.User.RoleAssigned" xml:space="preserve">
+    <value>نقش به کاربر داده شد.</value>
+  </data>
+  <data name="Identities.User.RoleRemoved" xml:space="preserve">
+    <value>نقش از کاربر گرفته شد.</value>
+  </data>
+  <data name="Identities.Role.Created" xml:space="preserve">
+    <value>نقش ایجاد شد.</value>
+  </data>
+  <data name="Identities.Role.Updated" xml:space="preserve">
+    <value>نقش به‌روزرسانی شد.</value>
+  </data>
+  <data name="Identities.Role.Deleted" xml:space="preserve">
+    <value>نقش حذف شد.</value>
+  </data>
+  <data name="Identities.Role.Activated" xml:space="preserve">
+    <value>نقش فعال شد.</value>
+  </data>
+  <data name="Identities.Role.Deactivated" xml:space="preserve">
+    <value>نقش غیرفعال شد.</value>
+  </data>
+  <data name="Identities.Role.FeatureGranted" xml:space="preserve">
+    <value>قابلیت به نقش داده شد.</value>
+  </data>
+  <data name="Identities.Role.FeatureRevoked" xml:space="preserve">
+    <value>قابلیت از نقش گرفته شد.</value>
+  </data>
+  <data name="Identities.Feature.Created" xml:space="preserve">
+    <value>قابلیت ایجاد شد.</value>
+  </data>
+  <data name="Identities.Feature.Updated" xml:space="preserve">
+    <value>قابلیت به‌روزرسانی شد.</value>
+  </data>
+  <data name="Identities.Feature.Deleted" xml:space="preserve">
+    <value>قابلیت حذف شد.</value>
+  </data>
+  <data name="Identities.Feature.AccessesReplaced" xml:space="preserve">
+    <value>دسترسی‌های قابلیت به‌روزرسانی شد.</value>
+  </data>
+  <data name="Identities.Access.Created" xml:space="preserve">
+    <value>دسترسی ایجاد شد.</value>
+  </data>
+  <data name="Identities.Access.Updated" xml:space="preserve">
+    <value>دسترسی به‌روزرسانی شد.</value>
+  </data>
+  <data name="Identities.Access.Deleted" xml:space="preserve">
+    <value>دسترسی حذف شد.</value>
+  </data>
+  <data name="Identities.Validation.UserNameRequired" xml:space="preserve">
+    <value>نام کاربری الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.UserNameTooLong" xml:space="preserve">
+    <value>نام کاربری بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.PasswordRequired" xml:space="preserve">
+    <value>رمز عبور الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.CurrentPasswordRequired" xml:space="preserve">
+    <value>رمز عبور فعلی الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.FirstNameRequired" xml:space="preserve">
+    <value>نام الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.FirstNameTooLong" xml:space="preserve">
+    <value>نام بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.LastNameRequired" xml:space="preserve">
+    <value>نام خانوادگی الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.LastNameTooLong" xml:space="preserve">
+    <value>نام خانوادگی بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.EmailInvalid" xml:space="preserve">
+    <value>نشانی ایمیل نامعتبر است.</value>
+  </data>
+  <data name="Identities.Validation.ProfilePictureUrlTooLong" xml:space="preserve">
+    <value>نشانی تصویر بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.ProfilePictureUrlInvalid" xml:space="preserve">
+    <value>نشانی تصویر باید یک نشانی کامل با https باشد.</value>
+  </data>
+  <data name="Identities.Validation.IdInvalid" xml:space="preserve">
+    <value>شناسه نامعتبر است.</value>
+  </data>
+  <data name="Identities.Validation.RoleNameRequired" xml:space="preserve">
+    <value>نام نقش الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.RoleNameTooLong" xml:space="preserve">
+    <value>نام نقش بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.DescriptionTooLong" xml:space="preserve">
+    <value>توضیحات بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.FeatureKeyRequired" xml:space="preserve">
+    <value>کلید قابلیت الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.AccessKeyRequired" xml:space="preserve">
+    <value>کلید دسترسی الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.KeyTooLong" xml:space="preserve">
+    <value>کلید بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.TitleRequired" xml:space="preserve">
+    <value>عنوان الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.TitleTooLong" xml:space="preserve">
+    <value>عنوان بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.HttpMethodInvalid" xml:space="preserve">
+    <value>متد HTTP نامعتبر است.</value>
+  </data>
+  <data name="Identities.Validation.RoutePatternRequired" xml:space="preserve">
+    <value>مسیر الزامی است.</value>
+  </data>
+  <data name="Identities.Validation.RoutePatternTooLong" xml:space="preserve">
+    <value>مسیر بیش از حد طولانی است.</value>
+  </data>
+  <data name="Identities.Validation.AccessModeInvalid" xml:space="preserve">
+    <value>نوع دسترسی نامعتبر است.</value>
+  </data>
+  <data name="Identities.Initial.Disabled.Forbidden" xml:space="preserve">
+    <value>راه‌اندازی اولیه غیرفعال است: کلید راه‌اندازی (Identities:SetupKey) تنظیم نشده است.</value>
+  </data>
+  <data name="Identities.Initial.InvalidSetupKey.Forbidden" xml:space="preserve">
+    <value>کلید راه‌اندازی نامعتبر است.</value>
+  </data>
+  <data name="Identities.Initial.DatabaseNotMigrated.Conflict" xml:space="preserve">
+    <value>دیتابیس Identities مایگریشن اعمال‌نشده دارد؛ پیش از راه‌اندازی اولیه آن را اعمال کنید.</value>
+  </data>
+  <data name="Identities.Initial.AlreadyInitialized.Conflict" xml:space="preserve">
+    <value>راه‌اندازی اولیه فقط روی دیتابیس خالی انجام می‌شود، اما این دیتابیس از قبل داده دارد ({0} کاربر، {1} نقش، {2} قابلیت، {3} دسترسی).</value>
+  </data>
+  <data name="Identities.Initial.Completed" xml:space="preserve">
+    <value>راه‌اندازی اولیه انجام شد.</value>
+  </data>
+  <data name="Identities.Validation.SetupKeyRequired" xml:space="preserve">
+    <value>کلید راه‌اندازی الزامی است.</value>
+  </data>
+</root>

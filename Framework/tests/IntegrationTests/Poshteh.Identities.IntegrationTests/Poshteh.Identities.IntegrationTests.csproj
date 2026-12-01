@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Runs against a real SQL Server: POSHTEH_IDENTITIES_SQL (or POSHTEH_SQL) when set, e.g. a CI service container,
+       otherwise a Testcontainers container (needs Docker). Without either every test is reported as skipped, unless
+       POSHTEH_REQUIRE_DATABASES=1 (CI), which makes them fail instead. Each run creates and drops its own database. -->
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Testcontainers.MsSql" />
+    <PackageReference Include="Testcontainers.PostgreSql" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\src\06.Modules\Poshteh.Identities\Poshteh.Identities.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="../../Shared/DatabaseServers.cs" Link="Shared/DatabaseServers.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Using Include="Poshteh.Testing" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Identities.User.NotFound" xml:space="preserve">
+    <value>User was not found.</value>
+  </data>
+  <data name="Identities.Role.NotFound" xml:space="preserve">
+    <value>Role was not found.</value>
+  </data>
+  <data name="Identities.Feature.NotFound" xml:space="preserve">
+    <value>Feature was not found.</value>
+  </data>
+  <data name="Identities.Feature.ParentNotFound" xml:space="preserve">
+    <value>The parent feature was not found.</value>
+  </data>
+  <data name="Identities.Access.NotFound" xml:space="preserve">
+    <value>Access was not found.</value>
+  </data>
+  <data name="Identities.User.AlreadyExists" xml:space="preserve">
+    <value>A user with this user name already exists.</value>
+  </data>
+  <data name="Identities.User.EmailAlreadyExists" xml:space="preserve">
+    <value>A user with this e-mail already exists.</value>
+  </data>
+  <data name="Identities.Role.AlreadyExists" xml:space="preserve">
+    <value>A role with this name already exists.</value>
+  </data>
+  <data name="Identities.Feature.AlreadyExists" xml:space="preserve">
+    <value>A feature with this key already exists.</value>
+  </data>
+  <data name="Identities.Access.AlreadyExists" xml:space="preserve">
+    <value>An access with this key already exists.</value>
+  </data>
+  <data name="Identities.User.LastAdministrator.Conflict" xml:space="preserve">
+    <value>This change would leave the system without an active administrator.</value>
+  </data>
+  <data name="Identities.User.LastDeveloper.Conflict" xml:space="preserve">
+    <value>This change would leave the system without an active developer.</value>
+  </data>
+  <data name="Identities.Role.SystemRole.Conflict" xml:space="preserve">
+    <value>System roles cannot be renamed or deleted.</value>
+  </data>
+  <data name="Identities.Feature.HasChildren.Conflict" xml:space="preserve">
+    <value>This feature has child features; delete or move them first.</value>
+  </data>
+  <data name="Identities.Feature.CircularParent" xml:space="preserve">
+    <value>A feature cannot be placed under itself or one of its descendants.</value>
+  </data>
+  <data name="Identities.Auth.Unauthorized" xml:space="preserve">
+    <value>Authentication is required.</value>
+  </data>
+  <data name="Identities.Permission.Forbidden" xml:space="preserve">
+    <value>You do not have permission to perform this action.</value>
+  </data>
+  <data name="Identities.Permission.AdministratorRole.Forbidden" xml:space="preserve">
+    <value>Only an administrator can change the administrator or system roles.</value>
+  </data>
+  <data name="Identities.Permission.DeveloperRole.Forbidden" xml:space="preserve">
+    <value>Only a developer can manage the developer role or users who have it.</value>
+  </data>
+  <data name="Identities.Permission.RoleEscalation.Forbidden" xml:space="preserve">
+    <value>You can only assign roles whose features you have yourself.</value>
+  </data>
+  <data name="Identities.Permission.FeatureEscalation.Forbidden" xml:space="preserve">
+    <value>You can only grant features you have yourself.</value>
+  </data>
+  <data name="Identities.Permission.UserManagement.Forbidden" xml:space="preserve">
+    <value>Only an administrator can manage users who have an administrator or system role.</value>
+  </data>
+  <data name="Identities.Permission.UserFeatureEscalation.Forbidden" xml:space="preserve">
+    <value>You can only manage users whose features are a subset of your own.</value>
+  </data>
+  <data name="Identities.Permission.Administration.Forbidden" xml:space="preserve">
+    <value>Only an administrator can change access and feature definitions.</value>
+  </data>
+  <data name="Identities.Permission.SelfRoleChange.Forbidden" xml:space="preserve">
+    <value>You cannot change your own roles.</value>
+  </data>
+  <data name="Identities.Permission.SelfPasswordReset.Forbidden" xml:space="preserve">
+    <value>You cannot reset your own password. Change it with your current password (me/change-password).</value>
+  </data>
+  <data name="Identities.User.InvalidUserName" xml:space="preserve">
+    <value>The user name is invalid.</value>
+  </data>
+  <data name="Identities.User.InvalidEmail" xml:space="preserve">
+    <value>The e-mail address is invalid.</value>
+  </data>
+  <data name="Identities.User.PasswordMismatch" xml:space="preserve">
+    <value>The current password is incorrect.</value>
+  </data>
+  <data name="Identities.User.Inactive" xml:space="preserve">
+    <value>This user account is inactive.</value>
+  </data>
+  <data name="Identities.User.PasswordInvalid" xml:space="preserve">
+    <value>The password does not meet the requirements: {0}</value>
+  </data>
+  <data name="Identities.Password.PasswordTooShort" xml:space="preserve">
+    <value>it is too short</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresDigit" xml:space="preserve">
+    <value>it needs a digit</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresLower" xml:space="preserve">
+    <value>it needs a lower-case letter</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresUpper" xml:space="preserve">
+    <value>it needs an upper-case letter</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresNonAlphanumeric" xml:space="preserve">
+    <value>it needs a symbol</value>
+  </data>
+  <data name="Identities.Password.PasswordRequiresUniqueChars" xml:space="preserve">
+    <value>it needs more distinct characters</value>
+  </data>
+  <data name="Identities.OperationFailed" xml:space="preserve">
+    <value>The operation could not be completed.</value>
+  </data>
+  <data name="Identities.User.Created" xml:space="preserve">
+    <value>User created.</value>
+  </data>
+  <data name="Identities.User.Updated" xml:space="preserve">
+    <value>User updated.</value>
+  </data>
+  <data name="Identities.User.Deleted" xml:space="preserve">
+    <value>User deleted.</value>
+  </data>
+  <data name="Identities.User.Activated" xml:space="preserve">
+    <value>User activated.</value>
+  </data>
+  <data name="Identities.User.Deactivated" xml:space="preserve">
+    <value>User deactivated.</value>
+  </data>
+  <data name="Identities.User.PasswordReset" xml:space="preserve">
+    <value>Password reset.</value>
+  </data>
+  <data name="Identities.User.PasswordChanged" xml:space="preserve">
+    <value>Password changed.</value>
+  </data>
+  <data name="Identities.User.ProfileUpdated" xml:space="preserve">
+    <value>Profile updated.</value>
+  </data>
+  <data name="Identities.User.EmailChanged" xml:space="preserve">
+    <value>Email changed.</value>
+  </data>
+  <data name="Identities.User.RoleAssigned" xml:space="preserve">
+    <value>Role assigned to the user.</value>
+  </data>
+  <data name="Identities.User.RoleRemoved" xml:space="preserve">
+    <value>Role removed from the user.</value>
+  </data>
+  <data name="Identities.Role.Created" xml:space="preserve">
+    <value>Role created.</value>
+  </data>
+  <data name="Identities.Role.Updated" xml:space="preserve">
+    <value>Role updated.</value>
+  </data>
+  <data name="Identities.Role.Deleted" xml:space="preserve">
+    <value>Role deleted.</value>
+  </data>
+  <data name="Identities.Role.Activated" xml:space="preserve">
+    <value>Role activated.</value>
+  </data>
+  <data name="Identities.Role.Deactivated" xml:space="preserve">
+    <value>Role deactivated.</value>
+  </data>
+  <data name="Identities.Role.FeatureGranted" xml:space="preserve">
+    <value>Feature granted to the role.</value>
+  </data>
+  <data name="Identities.Role.FeatureRevoked" xml:space="preserve">
+    <value>Feature revoked from the role.</value>
+  </data>
+  <data name="Identities.Feature.Created" xml:space="preserve">
+    <value>Feature created.</value>
+  </data>
+  <data name="Identities.Feature.Updated" xml:space="preserve">
+    <value>Feature updated.</value>
+  </data>
+  <data name="Identities.Feature.Deleted" xml:space="preserve">
+    <value>Feature deleted.</value>
+  </data>
+  <data name="Identities.Feature.AccessesReplaced" xml:space="preserve">
+    <value>Feature accesses updated.</value>
+  </data>
+  <data name="Identities.Access.Created" xml:space="preserve">
+    <value>Access created.</value>
+  </data>
+  <data name="Identities.Access.Updated" xml:space="preserve">
+    <value>Access updated.</value>
+  </data>
+  <data name="Identities.Access.Deleted" xml:space="preserve">
+    <value>Access deleted.</value>
+  </data>
+  <data name="Identities.Validation.UserNameRequired" xml:space="preserve">
+    <value>User name is required.</value>
+  </data>
+  <data name="Identities.Validation.UserNameTooLong" xml:space="preserve">
+    <value>User name is too long.</value>
+  </data>
+  <data name="Identities.Validation.PasswordRequired" xml:space="preserve">
+    <value>Password is required.</value>
+  </data>
+  <data name="Identities.Validation.CurrentPasswordRequired" xml:space="preserve">
+    <value>Current password is required.</value>
+  </data>
+  <data name="Identities.Validation.FirstNameRequired" xml:space="preserve">
+    <value>First name is required.</value>
+  </data>
+  <data name="Identities.Validation.FirstNameTooLong" xml:space="preserve">
+    <value>First name is too long.</value>
+  </data>
+  <data name="Identities.Validation.LastNameRequired" xml:space="preserve">
+    <value>Last name is required.</value>
+  </data>
+  <data name="Identities.Validation.LastNameTooLong" xml:space="preserve">
+    <value>Last name is too long.</value>
+  </data>
+  <data name="Identities.Validation.EmailInvalid" xml:space="preserve">
+    <value>The e-mail address is invalid.</value>
+  </data>
+  <data name="Identities.Validation.ProfilePictureUrlTooLong" xml:space="preserve">
+    <value>The picture address is too long.</value>
+  </data>
+  <data name="Identities.Validation.ProfilePictureUrlInvalid" xml:space="preserve">
+    <value>The picture address must be an absolute https address.</value>
+  </data>
+  <data name="Identities.Validation.IdInvalid" xml:space="preserve">
+    <value>The identifier is invalid.</value>
+  </data>
+  <data name="Identities.Validation.RoleNameRequired" xml:space="preserve">
+    <value>Role name is required.</value>
+  </data>
+  <data name="Identities.Validation.RoleNameTooLong" xml:space="preserve">
+    <value>Role name is too long.</value>
+  </data>
+  <data name="Identities.Validation.DescriptionTooLong" xml:space="preserve">
+    <value>Description is too long.</value>
+  </data>
+  <data name="Identities.Validation.FeatureKeyRequired" xml:space="preserve">
+    <value>Feature key is required.</value>
+  </data>
+  <data name="Identities.Validation.AccessKeyRequired" xml:space="preserve">
+    <value>Access key is required.</value>
+  </data>
+  <data name="Identities.Validation.KeyTooLong" xml:space="preserve">
+    <value>Key is too long.</value>
+  </data>
+  <data name="Identities.Validation.TitleRequired" xml:space="preserve">
+    <value>Title is required.</value>
+  </data>
+  <data name="Identities.Validation.TitleTooLong" xml:space="preserve">
+    <value>Title is too long.</value>
+  </data>
+  <data name="Identities.Validation.HttpMethodInvalid" xml:space="preserve">
+    <value>HTTP method is invalid.</value>
+  </data>
+  <data name="Identities.Validation.RoutePatternRequired" xml:space="preserve">
+    <value>Route is required.</value>
+  </data>
+  <data name="Identities.Validation.RoutePatternTooLong" xml:space="preserve">
+    <value>Route is too long.</value>
+  </data>
+  <data name="Identities.Validation.AccessModeInvalid" xml:space="preserve">
+    <value>Access mode is invalid.</value>
+  </data>
+  <data name="Identities.Initial.Disabled.Forbidden" xml:space="preserve">
+    <value>The initial setup is disabled: no setup key is configured (Identities:SetupKey).</value>
+  </data>
+  <data name="Identities.Initial.InvalidSetupKey.Forbidden" xml:space="preserve">
+    <value>The setup key is not valid.</value>
+  </data>
+  <data name="Identities.Initial.DatabaseNotMigrated.Conflict" xml:space="preserve">
+    <value>The Identities database has pending migrations; apply them before the initial setup.</value>
+  </data>
+  <data name="Identities.Initial.AlreadyInitialized.Conflict" xml:space="preserve">
+    <value>The initial setup runs only on an empty database, and this one already has data ({0} users, {1} roles, {2} features, {3} accesses).</value>
+  </data>
+  <data name="Identities.Initial.Completed" xml:space="preserve">
+    <value>Initial setup completed.</value>
+  </data>
+  <data name="Identities.Validation.SetupKeyRequired" xml:space="preserve">
+    <value>The setup key is required.</value>
+  </data>
+</root>

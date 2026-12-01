@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <!-- Coverage gate (CI, -p:CollectCoverage=true): see Directory.Build.targets. -->
+    <PoshtehCoverageInclude>[Poshteh.Core.ApplicationService]*,[Poshteh.Core.Calendar]*,[Poshteh.Endpoint.Api]*</PoshtehCoverageInclude>
+    <PoshtehCoverageThreshold>70</PoshtehCoverageThreshold>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\src\01.Core\Poshteh.Core.ApplicationService\Poshteh.Core.ApplicationService.csproj" />
+    <ProjectReference Include="..\..\..\src\01.Core\Poshteh.Core.Calendar\Poshteh.Core.Calendar.csproj" />
+    <ProjectReference Include="..\..\..\src\02.Infra\Poshteh.Infra.Data.Sql.Command\Poshteh.Infra.Data.Sql.Command.csproj" />
+    <ProjectReference Include="..\..\..\src\03.Endpoints\Poshteh.Endpoint.Api\Poshteh.Endpoint.Api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>

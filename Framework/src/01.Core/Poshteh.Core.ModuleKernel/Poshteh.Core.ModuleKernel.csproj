@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- No code yet (T8): not packed until it has a public API. -->
+    <IsPackable>false</IsPackable>
+    <Description>Poshteh's module descriptor/registration contract for composing bounded capabilities across topologies.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Poshteh.Core.Domain\Poshteh.Core.Domain.csproj" />
+    <ProjectReference Include="..\Poshteh.Core.Contract\Poshteh.Core.Contract.csproj" />
+  </ItemGroup>
+
+</Project>

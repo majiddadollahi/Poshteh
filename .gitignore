@@ -1,55 +1,104 @@
-# Prerequisites
-*.d
+# Poshteh — files that must never be committed.
+# Applies to the whole repository (Framework/, docs/, .github/). The template under
+# Framework/templates/.../content/PoshtehStarter has its own .gitignore that ships with generated projects.
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# ---------------------------------------------------------------------------
+# .NET build output
+# ---------------------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+.tmp-build/
+.tmp*/
+*.binlog
 
-# Linker output
-*.ilk
-*.map
-*.exp
+# Packed NuGet packages and coverage reports (Directory.Build.props / .targets write to Framework/artifacts/)
+artifacts/
+*.nupkg
+*.snupkg
+.nuget/
+packages/
 
-# Precompiled Headers
-*.gch
-*.pch
+# ---------------------------------------------------------------------------
+# Tests, coverage and benchmarks
+# ---------------------------------------------------------------------------
+[Tt]est[Rr]esult*/
+*.trx
+coverage/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
+# ---------------------------------------------------------------------------
+# Local databases created by samples and tests (SQLite / LocalDB)
+# ---------------------------------------------------------------------------
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
+# ---------------------------------------------------------------------------
+# Secrets and machine-local settings
+# ---------------------------------------------------------------------------
+appsettings.*.local.json
+appsettings.Local.json
+*.pfx
+*.p12
+.env
+.env.*
+!.env.example
 
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+# ---------------------------------------------------------------------------
+# IDEs and editors
+# ---------------------------------------------------------------------------
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.rsuser
+*.sln.docstates
+*.ncrunch*
+_ReSharper*/
+*.DotSettings.user
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# JetBrains Rider
+.idea/
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# VS Code (keep shared settings only)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
 
-# debug information files
-*.dwo
+# ---------------------------------------------------------------------------
+# Logs and temporary files
+# ---------------------------------------------------------------------------
+*.log
+[Ll]ogs/
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
+
+# ---------------------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store

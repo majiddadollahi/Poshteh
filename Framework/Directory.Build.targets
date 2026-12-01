@@ -1,0 +1,40 @@
+<Project>
+  <!-- Pack automatically on every build for projects that opted into IsPackable in their own .csproj. -->
+  <PropertyGroup Condition="'$(IsPackable)' == 'true'">
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <!-- Library packages share one English readme; projects with their own (e.g. Poshteh.Templates) keep it. -->
+  <PropertyGroup Condition="'$(IsPackable)' == 'true' and '$(PackageReadmeFile)' == ''">
+    <PackageReadmeFile>PACKAGE.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(IsPackable)' == 'true' and '$(PackageReadmeFile)' == 'PACKAGE.md'">
+    <None Include="$(MSBuildThisFileDirectory)PACKAGE.md" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
+
+  <!--
+    Code coverage (Coverlet). Off unless asked for: dotnet test -p:CollectCoverage=true (CI does).
+    Every test project measures the Poshteh assemblies it loads and writes a Cobertura report to
+    artifacts/coverage/<test project>/. A test project that owns a core package sets PoshtehCoverageInclude to that
+    package and PoshtehCoverageThreshold to the minimum line coverage; the run then fails below it.
+  -->
+  <ItemGroup Condition="'$(IsTestProject)' == 'true'">
+    <PackageReference Include="coverlet.msbuild">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <PropertyGroup Condition="'$(IsTestProject)' == 'true' and '$(CollectCoverage)' == 'true'">
+    <CoverletOutputFormat>cobertura</CoverletOutputFormat>
+    <CoverletOutput>$(MSBuildThisFileDirectory)artifacts/coverage/$(MSBuildProjectName)/</CoverletOutput>
+    <Include Condition="'$(PoshtehCoverageInclude)' != ''">$(PoshtehCoverageInclude)</Include>
+    <Include Condition="'$(PoshtehCoverageInclude)' == ''">[Poshteh.*]*</Include>
+    <Exclude>[*.Tests]*,[*.IntegrationTests]*,[*.ArchitectureTests]*,[*.ContractTests]*</Exclude>
+    <ExcludeByFile>**/Migrations/*.cs</ExcludeByFile>
+    <ExcludeByAttribute>GeneratedCodeAttribute,CompilerGeneratedAttribute,ExcludeFromCodeCoverageAttribute</ExcludeByAttribute>
+    <Threshold Condition="'$(PoshtehCoverageThreshold)' != ''">$(PoshtehCoverageThreshold)</Threshold>
+    <ThresholdType>line</ThresholdType>
+    <ThresholdStat>minimum</ThresholdStat>
+  </PropertyGroup>
+</Project>

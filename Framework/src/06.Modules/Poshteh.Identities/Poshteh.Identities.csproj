@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <Description>Poshteh Identities module: management of users, roles, features and accesses as an in-process module (SQL Server, ASP.NET Core Identity user store, ApiResponse controllers). Enabled with a single AddPoshtehIdentities call; it never issues tokens or registers authentication schemes.</Description>
+    <PackageTags>poshteh;identities;users;roles;permissions;aspnetcore-identity</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Poshteh.Identities.Contracts\Poshteh.Identities.Contracts.csproj" />
+    <ProjectReference Include="..\..\01.Core\Poshteh.Core.ApplicationService\Poshteh.Core.ApplicationService.csproj" />
+    <ProjectReference Include="..\..\03.Endpoints\Poshteh.Endpoint.Api\Poshteh.Endpoint.Api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Poshteh.Identities.Tests" />
+    <InternalsVisibleTo Include="Poshteh.Identities.IntegrationTests" />
+    <InternalsVisibleTo Include="Poshteh.Identities.Design" />
+  </ItemGroup>
+
+</Project>
